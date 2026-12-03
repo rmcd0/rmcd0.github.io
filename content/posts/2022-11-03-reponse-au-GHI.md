@@ -7,7 +7,7 @@ tags: ["ecology", "column"]
 image: "/assets/img/posts/2022-11-03-1-bvZALEwvlFHtayTYFNi0Fw-aaf781.webp"
 imageAlt: "Schéma : le large consensus scientifique international (GIEC, OMM, NASA…) face à la petite bulle des infos, médias et réseaux"
 permalink: "/reponse-au-GHI/"
-imageCaption: "[Source PNG](/assets/img/posts/2022-11-03-role-20des-20medias-3148b9.jpg) & [code source](https://github.com/r-m-c-d/sandbox/blob/9a1fb0ceed9bb544f8433fd037f74469ef449ac8/img-repo/role%20des%20medias.excalidraw) pour Excalidraw; libre de droits— liste bien sûr non exhaustive, j’ai mis selon l’inspiration"
+imageCaption: "[Source PNG](https://github.com/rmcd0/sandbox/blob/9a1fb0ceed9bb544f8433fd037f74469ef449ac8/img-repo/role%20des%20medias.png) & [code source](https://github.com/rmcd0/sandbox/blob/9a1fb0ceed9bb544f8433fd037f74469ef449ac8/img-repo/role%20des%20medias.excalidraw) pour Excalidraw; libre de droits— liste bien sûr non exhaustive, j’ai mis selon l’inspiration"
 alsoOn: "https://medium.com/@rmcd0/r%C3%A9ponse-au-ghi-c5a36144f22f"
 ---
 
@@ -77,7 +77,7 @@ Nous avons perdu 32% de la superficie forestière depuis l’époque préindustr
 
 **A +1.5°C de réchauffement planétaire**, sur 105000 espèces étudiées, 6% des insectes, 8% des plantes et 4% des vertébrés devraient perdre plus de la moitié de l’aire de leur niche climatique. 70 à 90% des récifs coralliens seront dégradés.
 
-**À +2°C**, ce seront 18% des insectes, 16% des plantes et 8% des vertébrés.   
+**À +2°C**, ce seront 18% des insectes, 16% des plantes et 8% des vertébrés.
 **99% des récifs coralliens seront perdus:** le corail représente moins de 1% de la surface océanique, mais il est essentiel à la survie de plus d’un tiers des espèces marines.
 
 D’ici à 2100, le pergélisol pourrait diminuer de 30% et libérer jusqu’à 160 milliards de tonnes de GES. Si la totalité du carbone contenu dans celui-ci était relâchée, la moyenne des températures planétaires atteindrait de +5°C à +8°C d’ici à 2100. Or, si nous dépassons les +2°C, jusqu’à 70% de celui-ci pourrait disparaître.
@@ -165,4 +165,4 @@ Les divers chiffres plus haut proviennent d’une synthèse cumulant de multiple
 
 Vous souhaitez reprendre ou modifier cet article pour l’adapter en réponse à un autre contenu grotesque publié dans un autre média? Servez-vous! Un petit crédit ou mention de l’article original serait appréciable :-)
 
-Le diagramme est également libre d’accès [sur mon Github](https://github.com/r-m-c-d/sandbox/blob/9a1fb0ceed9bb544f8433fd037f74469ef449ac8/img-repo/role%20des%20medias.excalidraw). C’est un extrait JSON du design fait sur [Excalidraw](https://excalidraw.com), il vous suffit de copier le code dans l’éditeur de texte de votre choix, de sauver le fichier avec l’extension “.excalidraw”, puis de l’importer depuis leur site.
+Le diagramme est également libre d’accès [sur mon Github](https://github.com/rmcd0/sandbox/blob/9a1fb0ceed9bb544f8433fd037f74469ef449ac8/img-repo/role%20des%20medias.excalidraw). C’est un extrait JSON du design fait sur [Excalidraw](https://excalidraw.com), il vous suffit de copier le code dans l’éditeur de texte de votre choix, de sauver le fichier avec l’extension “.excalidraw”, puis de l’importer depuis leur site.

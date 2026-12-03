@@ -7,13 +7,13 @@ tags: ["it", "tools"]
 permalink: "/use-case-DMS-implementation/"
 image: "/assets/img/posts/2023-05-13-1-Xjm35J1_dE-qEs6wADXzHQ-fc21ab.webp"
 imageAlt: "Invoice-to-Pay process diagram, with the future EDM storing the documents and their metadata"
-imageCaption: "I2P process — [source file](https://github.com/r-m-c-d/sandbox/blob/c7c1e4e4e66ef7216d17a58fd90d626d9657cc8f/diagrams-workflows/I2P_process.excalidraw)"
+imageCaption: "I2P process — [source file](https://github.com/rmcd0/sandbox/blob/c7c1e4e4e66ef7216d17a58fd90d626d9657cc8f/diagrams-workflows/I2P_process.png)"
 alsoOn: "https://medium.com/@rmcd0/use-case-dms-implementation-for-a-global-finance-department-64efb8c44948"
 ---
 
 Recently pitched to a panel for a project lead position in a global organisation, responsible for managing the implementation of a DMS in their global finance dept before scaling up to other business units. Here’s my (anonymised) slides and notes. Glad if it can be useful for you in a similar recruitment process!
 
-*Tl, dr: if you don’t care about side notes & context, jump to the slides* [*here*](https://docs.google.com/presentation/d/1d0MSFDz-KmjFkGv0jDEI3fsVSOCuDcQLqrmyiQekKk0/edit?usp=sharing)*:*
+*Tl, dr: skip side notes & context and jump to the slides? here:*
 
 > ▶ [Présentation](https://docs.google.com/presentation/embed?id=1d0MSFDz-KmjFkGv0jDEI3fsVSOCuDcQLqrmyiQekKk0&size=l)
 
@@ -111,11 +111,11 @@ Lastly, since the instruction sheet mentioned that the tests would include the s
 
 ### Sources:
 
-- [Pitch slides](https://docs.google.com/presentation/d/1d0MSFDz-KmjFkGv0jDEI3fsVSOCuDcQLqrmyiQekKk0/edit?usp=share_link)
-- I2P process: Excalidraw [raw code](https://github.com/r-m-c-d/sandbox/blob/c7c1e4e4e66ef7216d17a58fd90d626d9657cc8f/diagrams-workflows/I2P_process.excalidraw) — and [PNG](/assets/img/posts/2023-05-13-I2P_process-0e591b.jpg)
+- [Sides](https://docs.google.com/presentation/embed?id=1d0MSFDz-KmjFkGv0jDEI3fsVSOCuDcQLqrmyiQekKk0&size=l)
+- I2P process: Excalidraw [raw code](https://github.com/rmcd0/sandbox/blob/c7c1e4e4e66ef7216d17a58fd90d626d9657cc8f/diagrams-workflows/I2P_process.excalidraw) — and [PNG](https://github.com/rmcd0/sandbox/blob/c7c1e4e4e66ef7216d17a58fd90d626d9657cc8f/diagrams-workflows/I2P_process.png)
 - Software Sprint Test tool: [Gsheet template](https://docs.google.com/spreadsheets/d/1kNcGU-3XuCLVFcwiiehDA7ION6ONpDWJn_9CLX6UN2k/edit?usp=sharing)
 - Sandbox worksheet for DMS metadata variables: [Gsheet template](https://docs.google.com/spreadsheets/d/1B1AIaQcWvicYNuWzTf_ZaTZpiMSIRi_BaqagpW8GlhA/edit?usp=sharing)
 
 ### Outcome
 
-I’ve been hired and working there since then 🥳
+I’ve been hired and working there since then :-)

@@ -22,7 +22,7 @@ Si je dévore depuis très jeune mais avec une voracité toujours intacte tout l
 Je me suis d’ailleurs toujours demandé si d’autres minots de ma génération, dans d’autres régions, ressentaient les mêmes frissons que moi devant les archives du Débarquement et de la Seconde Guerre Mondiale en général. La Normandie fût l’espace de quelques semaines le centre du monde. Enfin, l’était-elle vraiment? Etait-ce parce que gamins nous jouions sur ces mêmes plages, incarnants avec nos fusils de bois les américains face à d’invisibles allemands, courant dans les crevasses de bombardement et autres restes de blockhaus lors des balades familiales le weekend, rejoignant à vélo les batteries antiaériennes proches de la maison afin de simuler une invasion?
 
 ![Cratères d’obus à la Pointe du Hoc — Source Wikipedia](/assets/img/posts/2020-06-06-1-8aE3zECnYAh2vkEM2uarqg-2510ac.jpg)
-*Cratères d’obus à la Pointe du Hoc — Source [Wikipedia](/assets/img/posts/2020-06-06-Fichier-Crat-C3-A8res_-C3-A0_la_pointe_du_Hoc-fe0541.jpg)*
+*Cratères d’obus à la Pointe du Hoc — Source [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Crat%C3%A8res_%C3%A0_la_pointe_du_Hoc.jpg)*
 
 Etait-ce parce que nombre de bâtiments de ma région, enfin ceux qui avaient été épargnés, portaient de nombreux stigmates de la guerre et d’innombrables plaques commémoratives? Ou parce qu’il y a un musée dans chaque bled de ma région (vous avez dit business? [Beaucoup sont néanmoins passionnants!](https://www.normandie-tourisme.fr/preparer-son-sejour/a-voir-a-faire/lieux-de-visite/sites-musees-d-day/)). Etait-ce parce qu’on retrouvait des éclats d’obus jusque dans le sol de notre propre jardin?
 

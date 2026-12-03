@@ -7,7 +7,7 @@ tags: ["ecology"]
 image: "/assets/img/posts/2023-02-07-1-wJ3zIUiu8BpEn7OiQwFAbg-3df4a2.webp"
 imageAlt: "Une barge rousse, oiseau échassier au long bec, dans l’herbe"
 permalink: "/un-jour-une-espece/"
-imageCaption: "Limosa lapponica “Barge rousse”, [Wikimedia Commons](/assets/img/posts/2023-02-07-File-Bar-tailed_Godwit-e27c1a.jpg)"
+imageCaption: "Limosa lapponica “Barge rousse”, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bar-tailed_Godwit.jpg)"
 alsoOn: "https://medium.com/@rmcd0/un-jour-une-esp%C3%A8ce-4a4f2c209e43"
 ---
 
